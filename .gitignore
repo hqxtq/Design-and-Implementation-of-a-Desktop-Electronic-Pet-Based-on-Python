@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 系统 / 编辑器
+desktop.ini
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.lnk
+
+# 本地日志与临时文件
+*.log

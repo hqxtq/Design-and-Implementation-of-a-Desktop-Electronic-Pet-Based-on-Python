@@ -1,0 +1,5 @@
+# 桌宠运行依赖
+PySide6>=6.6
+
+# 只有重新生成占位素材 (build_assets.py) 才需要：
+Pillow>=10.0
